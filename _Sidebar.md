@@ -5,3 +5,5 @@
   - 데이터형 적정성 여부를 검사하는  함수
   - 변수 선언방법
   - Naming Rule
+
+- [VB6에서 API 참조](ApiReference)
