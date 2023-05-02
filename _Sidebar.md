@@ -6,4 +6,4 @@
   - 변수 선언방법
   - Naming Rule
 
-- [VB6에서 API 참조](API Viewer)
+- [VB6에서 API 참조](API&npsp;Viewer)
