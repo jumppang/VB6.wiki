@@ -7,3 +7,5 @@
   - Naming Rule
 
 - [VB6에서 API 참조](API&nbsp;Viewer)
+
+- [내장함수]
